@@ -20,7 +20,7 @@ Add opt-in presets after the default one:
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>naitokosuke/renovate-config",
-    "github>naitokosuke/renovate-config:groupVitePlus",
+    "github>naitokosuke/renovate-config//group/vite-plus",
     "github>naitokosuke/renovate-config:automergeNonMajor"
   ]
 }
@@ -46,10 +46,10 @@ Saturday before 4am, Asia/Tokyo, for both updates and lock file maintenance. Inc
 
 Automerges minor and patch updates once CI passes. Use it only in repositories whose CI runs on pull requests.
 
-### groupVitePlus (opt-in)
+### group/vite-plus (opt-in)
 
 Moves `vite-plus`, `vite` (aliased to `@voidzero-dev/vite-plus-core`), `@voidzero-dev/*`, `vitest`, and `@vitest/*` in one PR, majors included.
 
-### groupVize (opt-in)
+### group/vize (opt-in)
 
 Moves `vize`, `@vizejs/*`, and `oxlint-plugin-vize` in one PR.
