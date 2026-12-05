@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Saturday before 4am, Asia/Tokyo, lock file maintenance included",
+  "timezone": "Asia/Tokyo",
+  "schedule": ["* 0-3 * * 6"],
+  "lockFileMaintenance": {
+    "schedule": ["* 0-3 * * 6"]
+  }
+}

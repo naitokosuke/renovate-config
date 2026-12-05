@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Vite+ bundles Vite and Vitest, so they move together, majors included",
+  "packageRules": [
+    {
+      "groupName": "Vite+",
+      "matchPackageNames": ["vite-plus", "vite", "@voidzero-dev/**", "vitest", "@vitest/**"]
+    }
+  ]
+}

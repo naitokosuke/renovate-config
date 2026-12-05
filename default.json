@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Base config for naitokosuke's repositories",
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    "abandonments:recommended",
+    ":maintainLockFilesWeekly",
+    "group:allNonMajor",
+    ":semanticCommitTypeAll(chore)",
+    "github>naitokosuke/renovate-config:schedule"
+  ],
+  "minimumReleaseAge": "3 days",
+  "rangeStrategy": "bump",
+  "packageRules": [
+    {
+      "groupName": "GitHub Actions",
+      "matchManagers": ["github-actions"]
+    }
+  ]
+}

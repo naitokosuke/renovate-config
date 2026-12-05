@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Vize's packages share one version",
+  "packageRules": [
+    {
+      "groupName": "Vize",
+      "matchPackageNames": ["vize", "@vizejs/**", "oxlint-plugin-vize"]
+    }
+  ]
+}
