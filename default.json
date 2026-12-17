@@ -12,7 +12,7 @@
     "github>naitokosuke/renovate-config//group/vite-plus",
     "github>naitokosuke/renovate-config//group/vize"
   ],
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "2 days",
   "rangeStrategy": "bump",
   "packageRules": [
     {
