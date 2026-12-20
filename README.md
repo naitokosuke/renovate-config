@@ -40,7 +40,7 @@ Add opt-in presets after the default one:
 
 ### schedule
 
-Saturday before 4am, Asia/Tokyo, for both updates and lock file maintenance. Included in `default`.
+Every weekend (Saturday and Sunday), Asia/Tokyo, for both updates and lock file maintenance. The Mend-hosted app runs a repository only daily until one of its Renovate PRs is merged, so a narrower window can go without a job. Included in `default`.
 
 ### automergeNonMajor (opt-in)
 
