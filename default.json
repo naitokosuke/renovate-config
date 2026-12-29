@@ -13,6 +13,7 @@
     "github>naitokosuke/renovate-config//group/vize"
   ],
   "minimumReleaseAge": "2 days",
+  "minimumReleaseAgePackageManagerSync": true,
   "rangeStrategy": "bump",
   "packageRules": [
     {

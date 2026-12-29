@@ -33,7 +33,7 @@ Add opt-in presets after the default one:
 * Every minor and patch update in one PR (`group:allNonMajor`), and the GitHub Actions in another
 * Weekly lock file maintenance
 * Bumps the ranges in `package.json` and pnpm catalogs instead of only the lockfile (`rangeStrategy: bump`)
-* Waits until a release is 2 days old
+* Waits until a release is 2 days old, and passes the same wait to pnpm and Cargo so that lock file maintenance follows it too
 * `chore(deps):` commit messages
 * Runs on the `schedule` preset
 * Keeps Vite+ and Vize in one PR each (`group/vite-plus`, `group/vize`)
