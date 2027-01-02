@@ -15,6 +15,7 @@
   "minimumReleaseAge": "2 days",
   "minimumReleaseAgePackageManagerSync": true,
   "rangeStrategy": "bump",
+  "nix": { "enabled": true },
   "packageRules": [
     {
       "groupName": "GitHub Actions",
